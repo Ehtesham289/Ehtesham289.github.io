@@ -1,8 +1,8 @@
-Delete your FreeChess account
+Delete your Matewood account
 
-You can request deletion even if you have uninstalled FreeChess or cannot open the app.
+You can request deletion even if you have uninstalled Matewood (also known as FreeChess, its earlier name) or cannot open the app.
 
-Email freechess.support@gmail.com with the subject “FreeChess account deletion”. Include the Google email address you used to sign in and, if you remember it, your FreeChess username. Do not send a password or sign-in code. We may ask you to verify that you own the account before deleting it.
+Email freechess.support@gmail.com with the subject “Matewood account deletion”. Include the Google email address you used to sign in and, if you remember it, your Matewood username. Do not send a password or sign-in code. We may ask you to verify that you own the account before deleting it.
 
 If you still have the app, open the More tab, then Account → Delete account.
 
